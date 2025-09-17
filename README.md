@@ -1,3 +1,2 @@
 ﻿# NewRepo
-Молокова Олеся УГИ-246004
-пончик)
+Molokova Olesya
